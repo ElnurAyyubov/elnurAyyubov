@@ -1,6 +1,6 @@
 ## Hi there 👋
 # 💫 About Me:
-🏫 Sophomore student at Koç University<br>🙂 Passionate about coding and math<br> 🔭 Trying to find myself in engineering and coding.
+🏫 Junior student at Koç University<br>🙂 Passionate about coding and math<br> 🔭 Trying to find myself in engineering and coding.
 
 
 ## 🌐 Socials:
